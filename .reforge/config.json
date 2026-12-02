@@ -1,0 +1,6 @@
+{
+  "name": "telephone",
+  "description": "CLI and MCP server for local messaging between Codex and Claude Code.",
+  "accent": "#4e6531",
+  "icon": "icon.svg"
+}
